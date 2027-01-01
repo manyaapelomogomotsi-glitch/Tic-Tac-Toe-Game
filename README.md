@@ -1,2 +1,2 @@
-# Tik-Tec_Toe
+# Tic-Tac_Toe
 Python
